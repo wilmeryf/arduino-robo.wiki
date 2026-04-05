@@ -11,7 +11,7 @@ Passo a passo para baixar e instalar:
 
 ---
 
-## TinkerCad
+## Tinkercad
 
 Link: [https://www.tinkercad.com/](https://www.tinkercad.com/)
 
