@@ -48,7 +48,7 @@ Chassis completo:
 
 ---
 
-## Esquema Elétrico:
+## Esquema Elétrico
 
 ### Passo a passo
 
